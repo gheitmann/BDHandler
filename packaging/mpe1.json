@@ -1,0 +1,21 @@
+{
+  "name": "Blu-ray Handler",
+  "id": "ae8391dd-92c7-4242-a189-018d64bbe828",
+  "version": [
+    0,
+    9,
+    7,
+    999
+  ],
+  "author": "Armand; MediaPortal 1.39 compatibility package by gheitmann",
+  "homepage": "https://github.com/gheitmann/BDHandler",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Blu-ray Handler for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "tools/BDHandler.dll",
+      "dest": "%Plugins%\\process\\BDHandler.dll"
+    }
+  ]
+}
