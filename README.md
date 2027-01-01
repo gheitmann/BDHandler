@@ -1,5 +1,13 @@
 # Blu-ray Handler 0.9.7.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/movies/bluray-handler-097
+- Original author(s): Armand
+- Licence: Original upstream licenses apply (no standalone licence file in the original package).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Compatibility port of Blu-ray Handler: no source code was publicly available; the original plugin binary from the upstream package is redistributed unchanged except for the assembly-level `CompatibleVersion("1.39.0.0")` attribute added with Mono.Cecil.
 
 | Item | Value |
